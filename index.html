@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" />
+    <meta name="description" content="ATM and vending solutions for businesses and events. Contact DHN Solutions LLC." />
+    <title>DHN Solutions LLC</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#home">DHN Solutions LLC</a>
+        <nav aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="home">
+        <p class="eyebrow">ATM &amp; VENDING SERVICES</p>
+        <h1>Simple solutions for your business or event.</h1>
+        <p>Explore ATM and vending options with DHN Solutions LLC.</p>
+        <a class="button" href="#contact">Contact us</a>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <h2>Services</h2>
+          <div class="service-list">
+            <div class="service">
+              <h3>ATM services</h3>
+              <p>Convenient cash access for customers and guests.</p>
+            </div>
+            <div class="service">
+              <h3>Vending services</h3>
+              <p>Easy access to refreshments and everyday items.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container narrow">
+          <h2>About us</h2>
+          <p>DHN Solutions LLC works with businesses and event organizers to explore practical ATM and vending options for their spaces. We’d be glad to hear what you need.</p>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-details">
+            <h2>Contact</h2>
+            <p>Tell us about your business or event.</p>
+            <a href="mailto:info@dhnsolutionsllc.com">info@dhnsolutionsllc.com</a>
+            <a href="tel:+16782011478">678-201-1478</a>
+          </div>
+          <form id="contact-form" class="contact-form">
+            <div class="field-row">
+              <label for="name">Name<input id="name" name="name" type="text" autocomplete="name" required /></label>
+              <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required /></label>
+            </div>
+            <div class="field-row">
+              <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" /></label>
+              <label for="address">Address<input id="address" name="address" type="text" autocomplete="street-address" /></label>
+            </div>
+            <label for="subject">Subject<input id="subject" name="subject" type="text" required /></label>
+            <label for="message">Message<textarea id="message" name="message" rows="5" required></textarea></label>
+            <button class="button" type="submit">Submit</button>
+            <p class="form-note">Submit opens a draft in your email app. Send it there to finish.</p>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>DHN Solutions LLC</span>
+        <span>© <span id="year">2026</span></span>
+      </div>
+    </footer>
+  </body>
+</html>
